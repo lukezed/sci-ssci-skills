@@ -83,15 +83,19 @@ Overlay supplied:
 
 Source revision (fidelity-preserving) before overlay:
 
-> The model — trained on 612 cases — was fast, robust, and accurate.
+> The model — trained on 612 cases — generalized well, and the approach is
+> simple, elegant, and powerful.
 
-After overlay (British spelling already fine; em-dash removed; triad broken):
+After overlay (em-dashes removed; `generalized` -> `generalised`; the
+promotional triad de-cadenced):
 
-> The model, trained on 612 cases, was fast and accurate under noise.
+> The model, trained on 612 cases, generalised well, and the approach is
+> simple and powerful.
 
-The number `612` and the reported properties are untouched; only punctuation
-and cadence changed. Had the triad carried three distinct measured results,
-the overlay would not collapse it, because that would drop reported content.
+The number `612` and the generalisation claim are untouched. Only the
+punctuation, the spelling variety, and a promotional triad describing the
+approach changed. Had the three terms been three distinct measured results,
+the overlay would not collapse them, because that would drop reported content.
 
 ## Reporting overlay edits
 
