@@ -12,7 +12,6 @@ Polish the writing, not the science. Improve clarity, precision, coherence, conc
 - Always read `references/invariants.md` and `references/output-contract.md`.
 - Read `references/rhetorical-routing.md` when polishing a complete section or when the section type is known.
 - Read `references/author-style-overlay.md` only when the user supplies or names a house style, personal voice, or other surface-style ruleset. Skip it otherwise.
-- Read `references/corpus-method.md` only when explaining how this Skill was built or what its evidence base can and cannot support.
 
 ## Inputs
 
